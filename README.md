@@ -50,8 +50,8 @@ Dla OpenWrt 25.12 można użyć gotowego pakietu APK dla BPi-R3. Pakiet zawiera 
 apk update
 apk add rpcd-mod-ucode luci-mod-admin-full libc
 cd /tmp
-wget https://github.com/Payti/sfp-diagnostics-luci-js/releases/download/18.11.2026-tag/sfp-diagnostics-luci-js-4-r3.apk
-apk add --allow-untrusted /tmp/sfp-diagnostics-luci-js-4-r3.apk
+wget https://github.com/Payti/sfp-diagnostics-luci-js/releases/download/27.12.2026-tag/sfp-diagnostics-luci-js-4-r4.apk
+apk add --allow-untrusted /tmp/sfp-diagnostics-luci-js-4-r4.apk
 apk add ethtool-full
 rm -rf /tmp/luci-modulecache
 /etc/init.d/rpcd restart
@@ -65,13 +65,13 @@ Gotowy pakiet v4 dla Banana Pi BPi-R3 jest dostępny także z dwóch mirrorów:
 
 | Plik | Mirror 1 | Mirror 2 |
 | --- | --- | --- |
-| `sfp-diagnostics-luci-js-4-r3.apk` | [sfp-diagnostics-luci-js-4-r3.apk](https://github.com/Payti/sfp-diagnostics-luci-js/releases/download/18.11.2026-tag/sfp-diagnostics-luci-js-4-r3.apk) | [sfp-diagnostics-luci-js-4-r3.apk](https://ns3274274.ip-5-39-87.eu/sfp/apk/sfp-diagnostics-luci-js-4-r3.apk) |
+| `sfp-diagnostics-luci-js-4-r4.apk` | [sfp-diagnostics-luci-js-4-r4.apk](https://github.com/Payti/sfp-diagnostics-luci-js/releases/download/27.12.2026-tag/sfp-diagnostics-luci-js-4-r4.apk) | [sfp-diagnostics-luci-js-4-r4.apk](https://ns3274274.ip-5-39-87.eu/sfp/apk/sfp-diagnostics-luci-js-4-r4.apk) |
 
 Opcjonalny, patchowany `ethtool 6.3` dla BPi-R3, z obsługą `ethtool --json -m`, również dostępny z dwóch mirrorów:
 
 | Plik | Mirror 1 | Mirror 2 |
 | --- | --- | --- |
-| `ethtool-full-bin-6.3-r1.apk` | [ethtool-full-bin-6.3-r1.apk](https://github.com/Payti/sfp-diagnostics-luci-js/releases/download/18.11.2026-tag/ethtool-full-bin-6.3-r1.apk) | [ethtool-full-bin-6.3-r1.apk](https://ns3274274.ip-5-39-87.eu/sfp/apk/ethtool-full-bin-6.3-r1.apk) |
+| `ethtool-full-bin-6.3-r1.apk` | [ethtool-full-bin-6.3-r1.apk](https://github.com/Payti/sfp-diagnostics-luci-js/releases/download/27.12.2026-tag/ethtool-full-bin-6.3-r1.apk) | [ethtool-full-bin-6.3-r1.apk](https://ns3274274.ip-5-39-87.eu/sfp/apk/ethtool-full-bin-6.3-r1.apk) |
 
 ## Budowanie z feeda OpenWrt
 
