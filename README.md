@@ -10,6 +10,7 @@ Rozszerzenie LuCI dla OpenWrt 25.12 przeznaczone dla Banana Pi BPi-R3. Dodaje st
 - długość fali, bitrate, kodowanie, zasięg SMF i obsługiwane standardy,
 - aktywne alarmy i zaimplementowane opcje modułu,
 - historia temperatury oraz mocy TX/RX z wykresami w bieżącej sesji LuCI,
+- obsługa trybu jasnego i ciemnego (m.in. motyw Aether oraz inne ciemne motywy LuCI) z automatycznym przełączaniem palety wykresów SVG i wskaźników DDM,
 - ręczne i automatyczne odświeżanie danych,
 - tłumaczenie interfejsu na język angielski.
 
@@ -22,7 +23,7 @@ Historia projektu:
 - v1: wcześniejsza wersja Lua dla OpenWrt 23.05,
 - v2: wersja JavaScript wymagająca `ethtool --json -m`,
 - v3: parser tekstowego wyjścia `ethtool -m` i tłumaczenie angielskie,
-- v4: wykresy TX/RX/temperatury oraz dalsze poprawki obsługi różnych modułów SFP.
+- v4: wykresy TX/RX/temperatury, obsługa trybu ciemnego (m.in. motyw Aether) oraz dalsze poprawki obsługi różnych modułów SFP.
 
 ## Wymagania
 
@@ -168,9 +169,9 @@ Screeny pochodzą z testów na Banana Pi BPi-R3 z OpenWrt 25.12:
 | --- | --- |
 | ![Ukryte wykresy](screenshots/sfp-2.png) | ![English UI](screenshots/sfp-3.png) |
 
-| SFP2: brak modułu |
-| --- |
-| ![Brak modułu SFP2](screenshots/sfp-4.png) |
+| SFP2: brak modułu | SFP1: tryb ciemny (Aether) |
+| --- | --- |
+| ![Brak modułu SFP2](screenshots/sfp-4.png) | ![Tryb ciemny Aether](screenshots/sfp-5.png) |
 
 ## Kompatybilność i konfiguracja
 
